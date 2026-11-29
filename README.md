@@ -14,14 +14,14 @@ x install mdfried
 
 ## Code insight
 
-Total: **13,996** lines of code across **49** files in the top 5 languages.
+Total: **14,050** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,277 | 462 | 1,258 | 37 |
+| Rust | 12,330 | 471 | 1,264 | 37 |
 | Nix | 723 | 34 | 115 | 5 |
 | Svg | 614 | 1 | 1 | 1 |
-| Toml | 367 | 5 | 29 | 5 |
+| Toml | 368 | 5 | 29 | 5 |
 | Sh | 13 | 1 | 4 | 1 |
 
 ## Source
@@ -32,28 +32,28 @@ Total: **13,996** lines of code across **49** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.22.8` (2026-10-13)
-- **Last commit**: 2026-11-01
+- **Latest**: `pr-screenshots` (2026-10-13)
+- **Last commit**: 2026-11-28
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 549 · **Forks**: 24 · **Open issues**: 69 · **Contributors**: 10
+- **Stars**: 550 · **Forks**: 25 · **Open issues**: 69 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 62 · **Merged PRs**: 124 · **Open PRs**: 5 · **Closed issues**: 59 · **Open issues**: 10 · **Commits**: 677
+- **Releases**: 63 · **Merged PRs**: 127 · **Open PRs**: 3 · **Closed issues**: 59 · **Open issues**: 10 · **Commits**: 681
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 1 | 4 | 0 | 0 | 1 |
-| last60d | 2026-09-29 | 2 | 7 | 5 | 1 | 0 | 17 |
-| 90d | 2026-08-30 | 3 | 9 | 5 | 1 | 3 | 23 |
-| last180d | 2026-06-01 | 10 | 33 | 5 | 9 | 6 | 109 |
-| 360d | 2025-12-03 | 32 | 114 | 5 | 43 | 10 | 461 |
-| last720d | 2024-12-08 | 62 | 124 | 5 | 59 | 10 | 659 |
+| 30d | 2026-10-30 | 1 | 4 | 2 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 3 | 10 | 3 | 1 | 0 | 0 |
+| 90d | 2026-08-31 | 4 | 12 | 3 | 1 | 3 | 0 |
+| last180d | 2026-06-02 | 11 | 36 | 3 | 9 | 6 | 0 |
+| 360d | 2025-12-04 | 33 | 117 | 3 | 43 | 10 | 0 |
+| last720d | 2024-12-09 | 63 | 127 | 3 | 59 | 10 | 652 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:32:50Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:23:14Z._
