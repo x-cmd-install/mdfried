@@ -14,11 +14,11 @@ x install mdfried
 
 ## Code insight
 
-Total: **14,295** lines of code across **49** files in the top 5 languages.
+Total: **14,297** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,574 | 490 | 1,282 | 37 |
+| Rust | 12,576 | 492 | 1,280 | 37 |
 | Nix | 723 | 34 | 115 | 5 |
 | Svg | 614 | 1 | 1 | 1 |
 | Toml | 369 | 5 | 29 | 5 |
@@ -38,22 +38,22 @@ Total: **14,295** lines of code across **49** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 556 · **Forks**: 24 · **Open issues**: 69 · **Contributors**: 11
+- **Stars**: 557 · **Forks**: 24 · **Open issues**: 69 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 132 · **Open PRs**: 2 · **Closed issues**: 59 · **Open issues**: 10 · **Commits**: 688
+- **Releases**: 63 · **Merged PRs**: 133 · **Open PRs**: 1 · **Closed issues**: 59 · **Open issues**: 10 · **Commits**: 689
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 8 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 3 | 15 | 2 | 1 | 0 | 0 |
-| 90d | 2026-09-05 | 4 | 16 | 2 | 1 | 0 | 0 |
-| last180d | 2026-06-07 | 10 | 36 | 2 | 9 | 5 | 0 |
-| 360d | 2025-12-09 | 33 | 122 | 2 | 43 | 10 | 0 |
-| last720d | 2024-12-14 | 63 | 132 | 2 | 59 | 10 | 656 |
+| 30d | 2026-11-05 | 1 | 9 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-06 | 3 | 15 | 1 | 1 | 0 | 27 |
+| 90d | 2026-09-06 | 4 | 17 | 1 | 1 | 0 | 32 |
+| last180d | 2026-06-08 | 9 | 35 | 1 | 8 | 5 | 89 |
+| 360d | 2025-12-10 | 33 | 123 | 1 | 43 | 10 | 472 |
+| last720d | 2024-12-15 | 63 | 133 | 1 | 58 | 10 | 649 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:17:27Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:29:01Z._
