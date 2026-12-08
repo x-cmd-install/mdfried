@@ -48,12 +48,12 @@ Total: **14,297** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 9 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 15 | 1 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 4 | 17 | 1 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 8 | 33 | 1 | 8 | 5 | 0 |
-| 360d | 2025-12-11 | 33 | 123 | 1 | 43 | 10 | 0 |
-| last720d | 2024-12-16 | 63 | 133 | 1 | 57 | 10 | 649 |
+| 30d | 2026-11-08 | 1 | 9 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-09 | 2 | 15 | 1 | 1 | 0 | 21 |
+| 90d | 2026-09-09 | 4 | 17 | 1 | 1 | 0 | 34 |
+| last180d | 2026-06-11 | 8 | 33 | 1 | 8 | 5 | 73 |
+| 360d | 2025-12-13 | 33 | 122 | 1 | 41 | 10 | 467 |
+| last720d | 2024-12-18 | 63 | 133 | 1 | 56 | 10 | 648 |
 
 ## Release assets
 
@@ -65,16 +65,6 @@ Total: **14,297** lines of code across **49** files in the top 5 languages.
 | [mdfried_macos_aarch64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_aarch64) | 183.7 MiB | `native/darwin/arm64` |
 | [mdfried_macos_x86_64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_x86_64) | 183.0 MiB | `native/darwin/x64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/mdfried). **10** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.22.8` | ✅ latest |
-| Homebrew | `0.22.8` | ✅ latest |
-| Nix unstable | `0.22.8` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mdfried` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:03:39Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:33:03Z._

@@ -48,12 +48,12 @@ x install mdfried
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 9 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 3 | 15 | 1 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 4 | 17 | 1 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 8 | 33 | 1 | 8 | 5 | 0 |
-| 360d | 2025-12-11 | 33 | 123 | 1 | 43 | 10 | 0 |
-| last720d | 2024-12-16 | 63 | 133 | 1 | 57 | 10 | 649 |
+| 30d | 2026-11-08 | 1 | 9 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-09 | 2 | 15 | 1 | 1 | 0 | 21 |
+| 90d | 2026-09-09 | 4 | 17 | 1 | 1 | 0 | 34 |
+| last180d | 2026-06-11 | 8 | 33 | 1 | 8 | 5 | 73 |
+| 360d | 2025-12-13 | 33 | 122 | 1 | 41 | 10 | 467 |
+| last720d | 2024-12-18 | 63 | 133 | 1 | 56 | 10 | 648 |
 
 ## Release 资产
 
@@ -65,16 +65,6 @@ x install mdfried
 | [mdfried_macos_aarch64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_aarch64) | 183.7 MiB | `native/darwin/arm64` |
 | [mdfried_macos_x86_64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_x86_64) | 183.0 MiB | `native/darwin/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mdfried) 上共有 **14** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.22.8` | ✅ latest |
-| Homebrew | `0.22.8` | ✅ latest |
-| Nix unstable | `0.22.8` | ✅ latest |
-
 ## 改进这些数据
 
 mdfried 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mdfried` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +74,4 @@ mdfried 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:03:39Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:33:03Z._
