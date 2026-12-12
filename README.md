@@ -48,12 +48,12 @@ Total: **14,297** lines of code across **49** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 9 | 3 | 0 | 1 | 14 |
-| last60d | 2026-10-12 | 2 | 13 | 4 | 1 | 1 | 21 |
-| 90d | 2026-09-12 | 4 | 17 | 4 | 1 | 1 | 34 |
-| last180d | 2026-06-14 | 7 | 30 | 4 | 8 | 6 | 73 |
-| 360d | 2025-12-16 | 32 | 120 | 4 | 40 | 11 | 467 |
-| last720d | 2024-12-21 | 63 | 133 | 4 | 55 | 11 | 648 |
+| 30d | 2026-11-12 | 1 | 9 | 3 | 0 | 1 | 14 |
+| last60d | 2026-10-13 | 2 | 13 | 4 | 1 | 1 | 21 |
+| 90d | 2026-09-13 | 4 | 17 | 4 | 1 | 1 | 34 |
+| last180d | 2026-06-15 | 7 | 30 | 4 | 8 | 6 | 73 |
+| 360d | 2025-12-17 | 32 | 120 | 4 | 40 | 11 | 467 |
+| last720d | 2024-12-22 | 62 | 132 | 4 | 55 | 11 | 641 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:25:05Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:01:26Z._
