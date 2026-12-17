@@ -14,11 +14,11 @@ x install mdfried
 
 ## Code insight
 
-Total: **14,342** lines of code across **49** files in the top 5 languages.
+Total: **14,349** lines of code across **49** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,621 | 497 | 1,287 | 37 |
+| Rust | 12,628 | 499 | 1,285 | 37 |
 | Nix | 723 | 34 | 115 | 5 |
 | Svg | 614 | 1 | 1 | 1 |
 | Toml | 369 | 5 | 29 | 5 |
@@ -33,27 +33,27 @@ Total: **14,342** lines of code across **49** files in the top 5 languages.
 ## Release
 
 - **Latest**: `pr-screenshots` (2026-10-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-16
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 560 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
+- **Stars**: 561 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 136 · **Open PRs**: 2 · **Closed issues**: 60 · **Open issues**: 10 · **Commits**: 695
+- **Releases**: 63 · **Merged PRs**: 137 · **Open PRs**: 1 · **Closed issues**: 60 · **Open issues**: 10 · **Commits**: 696
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 12 | 1 | 1 | 0 | 12 |
-| last60d | 2026-10-17 | 1 | 14 | 1 | 2 | 0 | 19 |
-| 90d | 2026-09-17 | 4 | 19 | 2 | 2 | 0 | 35 |
-| last180d | 2026-06-19 | 7 | 29 | 2 | 9 | 5 | 52 |
-| 360d | 2025-12-21 | 31 | 119 | 2 | 38 | 10 | 439 |
-| last720d | 2024-12-26 | 57 | 132 | 2 | 56 | 10 | 624 |
+| 30d | 2026-11-17 | 1 | 13 | 0 | 1 | 0 | 13 |
+| last60d | 2026-10-18 | 1 | 15 | 0 | 2 | 0 | 20 |
+| 90d | 2026-09-18 | 4 | 20 | 1 | 2 | 0 | 36 |
+| last180d | 2026-06-20 | 7 | 30 | 1 | 9 | 5 | 53 |
+| 360d | 2025-12-22 | 29 | 118 | 1 | 37 | 10 | 440 |
+| last720d | 2024-12-27 | 57 | 133 | 1 | 56 | 10 | 624 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:45:56Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:44:31Z._
