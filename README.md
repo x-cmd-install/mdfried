@@ -38,22 +38,22 @@ Total: **14,803** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 563 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
+- **Stars**: 564 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 138 · **Open PRs**: 0 · **Closed issues**: 61 · **Open issues**: 9 · **Commits**: 697
+- **Releases**: 63 · **Merged PRs**: 138 · **Open PRs**: 1 · **Closed issues**: 61 · **Open issues**: 9 · **Commits**: 697
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 13 | 0 | 1 | 0 | 14 |
-| last60d | 2026-10-20 | 1 | 14 | 0 | 2 | 0 | 21 |
-| 90d | 2026-09-20 | 3 | 21 | 0 | 2 | 0 | 37 |
-| last180d | 2026-06-22 | 5 | 28 | 0 | 10 | 4 | 54 |
-| 360d | 2025-12-24 | 27 | 118 | 0 | 38 | 9 | 441 |
-| last720d | 2024-12-29 | 56 | 134 | 0 | 57 | 9 | 616 |
+| 30d | 2026-11-20 | 1 | 13 | 1 | 1 | 0 | 14 |
+| last60d | 2026-10-21 | 1 | 14 | 1 | 2 | 0 | 21 |
+| 90d | 2026-09-21 | 3 | 21 | 1 | 2 | 0 | 37 |
+| last180d | 2026-06-23 | 5 | 28 | 1 | 10 | 4 | 54 |
+| 360d | 2025-12-25 | 27 | 114 | 1 | 37 | 9 | 418 |
+| last720d | 2024-12-30 | 56 | 134 | 1 | 57 | 9 | 616 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:38:28Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:04Z._
