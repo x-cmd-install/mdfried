@@ -38,7 +38,7 @@ Total: **14,803** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 564 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
+- **Stars**: 565 · **Forks**: 23 · **Open issues**: 70 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **14,803** lines of code across **51** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 13 | 1 | 1 | 0 | 14 |
-| last60d | 2026-10-21 | 1 | 14 | 1 | 2 | 0 | 21 |
-| 90d | 2026-09-21 | 3 | 21 | 1 | 2 | 0 | 37 |
-| last180d | 2026-06-23 | 5 | 28 | 1 | 10 | 4 | 54 |
-| 360d | 2025-12-25 | 27 | 114 | 1 | 37 | 9 | 418 |
-| last720d | 2024-12-30 | 56 | 134 | 1 | 57 | 9 | 616 |
+| 30d | 2026-11-21 | 1 | 13 | 1 | 1 | 0 | 14 |
+| last60d | 2026-10-22 | 1 | 14 | 1 | 2 | 0 | 21 |
+| 90d | 2026-09-22 | 3 | 21 | 1 | 2 | 0 | 37 |
+| last180d | 2026-06-24 | 5 | 28 | 1 | 10 | 4 | 54 |
+| 360d | 2025-12-26 | 26 | 109 | 1 | 36 | 7 | 418 |
+| last720d | 2024-12-31 | 55 | 134 | 1 | 57 | 9 | 610 |
 
 ## Release assets
 
@@ -65,16 +65,6 @@ Total: **14,803** lines of code across **51** files in the top 5 languages.
 | [mdfried_macos_aarch64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_aarch64) | 183.7 MiB | `native/darwin/arm64` |
 | [mdfried_macos_x86_64](https://github.com/benjajaja/mdfried/releases/download/v0.22.8/mdfried_macos_x86_64) | 183.0 MiB | `native/darwin/x64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/mdfried). **10** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.22.8` | ✅ latest |
-| Homebrew | `0.22.8` | ✅ latest |
-| Nix unstable | `0.22.8` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mdfried` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +74,4 @@ Install metadata for mdfried lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:04Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:26Z._
